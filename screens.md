@@ -11,10 +11,10 @@
 - стрелки-указатели к другим объектам, с кратким (возможно, урезанным, с полным описаниям по холду на конкретный указатель) описанием. 
 
 ### Текущее положение идей, в формате блокнотной страницы:
-![viewfinder_screen](https://dl.dropbox.com/s/a43twxhwdqy8gog/viewfinder_screen.png?dl=0)
+![viewfinder_screen](https://github.com/OSLL/adfmp18-PiterSights/blob/master/viewfinder_screen.jpg)
 
 ## Экран карты и маршрутов
 
 ### Текущее положение идей, в формате блокнотной страницы: 
-![map_screen](https://dl.dropbox.com/s/6oileamiy34c6q9/map_screen.png?dl=0)
+![map_screen](https://github.com/OSLL/adfmp18-PiterSights/blob/master/map_screen.jpg)
 
